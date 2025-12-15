@@ -42,7 +42,7 @@ const Footer = () => {
             {/* === SOCIAL ICONS === */}
             <div  className="flex justify-center gap-5 mb-6">
                 <a
-                    href="https://www.facebook.com/raihan.hossen.538543"
+                    href="https://www.facebook.com/Asrafulislamsabbir1902003"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-9 h-9 flex items-center justify-center bg-gray-800 text-white rounded-full hover:bg-indigo-600 transition"
@@ -50,7 +50,7 @@ const Footer = () => {
                     <FaFacebookF />
                 </a>
                 <a
-                    href="https://www.linkedin.com/in/raihan-hossen-dev/"
+                    href="https://www.linkedin.com/in/md-asraful-islam-sabbir/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-9 h-9 flex items-center justify-center bg-gray-800 text-white rounded-full hover:bg-indigo-600 transition"
@@ -58,7 +58,7 @@ const Footer = () => {
                     <FaLinkedinIn />
                 </a>
                 <a
-                    href="https://github.com/MD-RaihanHossen"
+                    href="https://github.com/Md-Asraful-Islam-Subbir"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-9 h-9 flex items-center justify-center bg-gray-800 text-white rounded-full hover:bg-indigo-600 transition"
