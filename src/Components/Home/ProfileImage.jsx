@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import profileImg2 from "../../assets/Images/profileImg2.png";
+import profileImg2 from "../../assets/Images/profileImg3.png";
 
 const ProfileImage = () => {
     return (

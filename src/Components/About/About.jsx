@@ -52,7 +52,7 @@ const About = () => {
 
                 {/* TEXT */}
                 <p className="text-gray-600 mb-6 justify-center">
-                    I’m a Frontend Developer skilled in HTML, CSS, JavaScript, React, and Tailwind CSS. I’ve also explored backend tools like Express.js, MongoDB, Firebase, and JWT.Now I’m now focusing on frontend development and eager to start my professional career.I’m very passionate about the work that I do.
+                    I’m a dedicated Frontend Developer skilled in HTML, CSS, JavaScript, React, and Tailwind CSS. I’ve also explored backend tools like Express.js, MongoDB, Firebase, and JWT.Now I’m now focusing on frontend development and enjoy solving real-world problems through practical and impactful software solutions.I’m very passionate about the work that I do.
                 </p>
 
                 {/* BUTTON */}

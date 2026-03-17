@@ -72,7 +72,7 @@ const BannerData = () => {
           />
         </h1>
         <h2 className="text-base md:text-lg lg:text-xl text-gray-500 mt-2">
-          Frontend Developer (MERN Stack)
+          Frontend Developer | React & Next.js Developer
         </h2>
       </div>
 
